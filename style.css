@@ -1,0 +1,234 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-image: url(./dumbbell-1966702_1280.jpg);
+  background-repeat: no-repeat;
+  background-position: top;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  font-size: large;
+  font-family: 'Roboto', sans-serif;
+  color: white;
+  padding: 20px; /* Add padding to body to prevent edge touching on small screens */
+}
+
+/* Main Container for Side-by-Side Layout */
+.container {
+  display: flex;
+  flex-direction: row;
+  gap: 2vw;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  max-width: 1200px;
+  flex: 1; /* Allow main container to grow and push footer to bottom */
+}
+
+.section{
+  background-color:rgba(10, 10, 10, 0.027); /* Slightly darker for better readability */
+  backdrop-filter: blur(10px); /* Glassmorphism effect */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 1vw;
+  box-shadow: 0px 0px 30px 5px rgba(255, 255, 255, 0.1);
+  padding-bottom: 2vh;
+  flex: 1; /* Allow items to grow */
+  max-width: 500px; /* Limit width of each section */
+}
+
+.divH1{
+  width: 100%;
+  margin-top: 2vh;
+  margin-bottom: 2vh;
+  text-align: center;
+  border-bottom: 1px solid white;
+  padding-bottom: 1vh;
+}
+
+.input-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Align labels to start */
+  padding: 0 2vw; /* Horizontal padding */
+  margin-bottom: 2vh;
+}
+
+.LabelNome{
+  margin-bottom: 1vh;
+  font-weight: 900;
+  font-size: 1.1em;
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+
+.InputNome, .InputAltura, .InputPeso{
+  padding: 1.5vh;
+  border-radius: 5px;
+  border: none;
+  width: 100%; /* Full width within the group */
+  font-size: 1rem;
+}
+
+.error-msg {
+  display: none;
+  margin-top: 0.5vh;
+  font-size: 0.8em;
+  color: #ff6b6b;
+  width: 100%;
+  text-align: left;
+}
+
+.BtnCalular{
+  background-color: rgba(255, 255, 255, 0.2);
+  color:white;
+  width: 90%;
+  padding: 1.5vh;
+  margin-bottom: 3vh;
+  font-size: 1.1em;
+  border-radius: 5px;
+  box-shadow: 0px 0px 10px 2px rgba(255,255,255,0.2);
+  cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.3);
+  transition: background-color 0.3s;
+}
+
+.BtnCalular:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.Resultado{
+  width: 90%;
+  min-height: 15vh;
+  background-color: rgba(0, 0, 0, 0.3);
+  color:white;
+  margin-bottom: 2vh;
+  border-radius: 5px;
+  text-align: left;
+  padding: 2vh;
+  box-shadow: inset 0px 0px 10px rgba(0,0,0,0.5);
+}
+
+.IMC{
+  font-size: 1em;
+  margin-top: 1vh;
+  line-height: 1.5;
+}
+
+.submit{
+  background-color: rgba(255, 255, 255, 0.2);
+  display: none;
+  color:white;
+  width: 90%;
+  padding: 1.5vh;
+  margin-bottom: 3vh;
+  font-size: 1em;
+  border-radius: 5px; 
+  box-shadow: 0px 0px 10px 2px rgba(255,255,255,0.2);
+  cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+/* Reference Table Styles */
+.table-content {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 1vh;
+  margin-bottom: 2vh;
+}
+
+.table-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 1vh;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  font-size: 0.9em;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-row.highlight {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 5px;
+  font-weight: 400;
+  font-size: 1em;
+  border-bottom: none;
+}
+.formula1{
+ margin-top: 3vh;
+ text-align: center;
+ font-weight: 600;
+ font-size: 1em;
+}
+.formula2{
+ font-weight: 400;
+ font-size: 1em;
+}
+ .footer{
+  width: 100%;
+  padding: 1.25rem 1rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0);
+  color: #ffffff;
+  border-radius: 0.5rem;
+}
+a{
+ text-decoration: none;
+ color: white;
+}
+a:hover{
+  color: blue;
+}
+
+/* Ensure footer stays at the bottom when content is short */
+footer.footer {
+  margin-top: auto;
+}
+
+
+/* --- Breakpoints --- */
+
+/* Tablet and smaller (Stack vertically) */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 4vh;
+  }
+
+  .section {
+    width: 80vw;
+    max-width: none;
+  }
+ 
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .section {
+    width: 95vw;
+  }
+
+  .H1Calc {
+    font-size: 1.5rem;
+  }
+
+  .table-row {
+    font-size: 0.85em;
+  }
+ 
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="dumbbell-1966702_1280.jpg" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <title>Calculadora IMC</title>
+</head>
+<body>
+   <main class="container">
+     <!-- Calculator Section -->
+     <section class="section calculator">
+        <div class="divH1">
+          <h1 class="H1Calc">Calculadora - IMC</h1>
+        </div>
+        
+        <form id="imcForm">
+          <div class="input-group">
+            <label class="LabelNome" for="Nome">Nome:</label>
+            <input class="InputNome" type="text" name="Nome" id="Nome" placeholder="Digite seu nome">
+            <p id="nomeerro" class="error-msg">Campo obrigatório</p>
+          </div>
+
+          <div class="input-group">
+            <label class="LabelNome" for="Altura">Altura (cm):</label>
+            <input class="InputAltura" type="number" name="Altura" id="Altura" placeholder="Ex: 170">
+            <p id="alturaerro" class="error-msg">Campo obrigatório</p>
+          </div>
+
+          <div class="input-group">
+            <label class="LabelNome" for="Peso">Peso (kg):</label>
+            <input class="InputPeso" type="number" name="Peso" id="Peso" placeholder="Ex: 70">
+            <p id="pesoerro" class="error-msg">Campo obrigatório</p>
+          </div>
+
+          <button class="BtnCalular" id="BtnCalular" type="button">Calcular</button>
+        </form>
+
+        <div class="Resultado" id="ResultadoContainer">
+            <h2>Resultado:</h2>
+            <p class="IMC" id="IMC"></p>
+        </div>
+        <button id="submit" class="submit" type="button">Novo Cálculo</button>
+     </section>
+
+     <!-- Reference Table Section -->
+     <section class="section reference-table">
+        <div class="divH1">
+          <h1 class="H1Calc">Tabela IMC</h1>
+        </div>
+        <div class="table-content">
+          <div class="table-row" id="row-underweight">
+            <span class="category">Abaixo do peso</span>
+            <span class="range">&lt; 18,5</span>
+          </div>
+          <div class="table-row" id="row-normal">
+            <span class="category">Peso normal</span>
+            <span class="range">18,5 - 24,9</span>
+          </div>
+          <div class="table-row" id="row-overweight">
+            <span class="category">Sobrepeso</span>
+            <span class="range">25,0 - 29,9</span>
+          </div>
+          <div class="table-row" id="row-obesity">
+            <span class="category">Obesidade</span>
+            <span class="range">30,0 - 39,9</span>
+          </div>
+          <div class="table-row" id="row-severe">
+            <span class="category">Obesidade grave</span>
+            <span class="range">&ge; 40,0</span>
+          </div>
+          <p class="formula1">Formula do cauculo IMC<br></p>
+        <p class="formula2">Exemplo: Se uma pessoa pesa 83 kg e tem 1,75 m de altura:<br><br>
+        altura = 1.75 × 1.75 = 3.0625<br>
+        IMC = 83 ÷ 3.0625 = 27.10</p>
+        </div>
+        
+     </section>
+   </main>
+   <footer class="footer">
+  <p>&copy; 2025 Calculadora IMC. Todos os direitos reservados.</p>
+  <p>Desenvolvido por: <a href="https://www.instagram.com/cleriston.ferreira10/">Cleriston Batista</a></p>
+</footer>
+   <script src="Js.js"></script>
+</body>
+</html>
